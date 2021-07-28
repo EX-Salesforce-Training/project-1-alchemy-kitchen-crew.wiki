@@ -7,7 +7,7 @@ Products
 
 Sales Cloud - Reports and Dashboards:
 * Reports with charts based on region, value, and service type.
-* Data visualization with Lightning dashboard components.
+* Data visualization of custom report types using Lightning dashboard components.
 
 Sales Cloud - Price Books:
 * Standard and custom price books for marking up and discounting products.

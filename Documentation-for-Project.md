@@ -2,10 +2,18 @@ Documentation:
 
 
 Products
-* different record types for car, car service, and add-on feature.
+* Record types for car, car service, and add-on feature.
 
 
-Support- Cases:
+Sales Cloud - Reports and Dashboards:
+* Reports with charts based on region, value, and service type.
+* Data visualization with Lightning dashboard components.
+
+Sales Cloud - Price Books:
+* Standard and custom price books for marking up and discounting products.
+
+
+Support - Cases:
 * Case-Queues: Car Experts, Service Experts, Feature Experts, High-Value Customers (Revenue > 1000000)
 * Auto-Response: Send customers email confirming their case.
 * Case-Assignment Rules: 

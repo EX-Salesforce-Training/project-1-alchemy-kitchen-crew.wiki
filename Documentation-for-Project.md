@@ -2,7 +2,7 @@ Documentation:
 
 
 Products
-* Record types for car, car service, and add-on feature.
+* Record types for car, car service, and add-on features.
 
 
 Sales Cloud - Reports and Dashboards:

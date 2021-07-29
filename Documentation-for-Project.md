@@ -9,8 +9,10 @@ Sales Cloud - Reports and Dashboards:
 * Reports with charts based on region, value, and service type.
 * Data visualization of custom report types using Lightning dashboard components.
 
+
 Sales Cloud - Price Books:
 * Standard and custom price books for marking up and discounting products.
+* Paginated, user-friendly VisualForce record page.
 
 
 Support - Cases:

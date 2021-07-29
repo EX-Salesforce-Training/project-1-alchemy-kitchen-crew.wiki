@@ -23,3 +23,6 @@ Support - Cases:
      2. Cases assigned by reason to respective case queues (car, service, feature, billing)
 * Basic Web to Case Form Created
 * Case Escalation Rules: When case hasn't been addressed in 3 days (within business hours) it gets escalated to Head of Support (right now just milan, need to create users)
+
+
+VisualForce Pages : 

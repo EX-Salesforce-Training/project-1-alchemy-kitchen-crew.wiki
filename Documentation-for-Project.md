@@ -1,20 +1,17 @@
-Documentation: 
-
-
-Products
+#Products
 * Record types for car, car service, and add-on features.
 
 
-Sales Cloud - Reports and Dashboards:
+#Sales Cloud - Reports and Dashboards:
 * Reports with charts based on region, value, and service type.
 * Data visualization of custom report types using Lightning dashboard components.
 
 
-Sales Cloud - Price Books:
+#Sales Cloud - Price Books:
 * Standard and custom price books for marking up and discounting products.
 
 
-Support - Cases:
+#Support - Cases:
 * Case-Queues: Car Experts, Service Experts, Feature Experts, High-Value Customers (Revenue > 1000000)
 * Auto-Response: Send customers email confirming their case.
 * Case-Assignment Rules: 
@@ -24,5 +21,5 @@ Support - Cases:
 * Case Escalation Rules: When case hasn't been addressed in 3 days (within business hours) it gets escalated to Head of Support (right now just milan, need to create users)
 
 
-VisualForce Pages : 
+#VisualForce Pages : 
 * Paginated, styled Price Book record page.

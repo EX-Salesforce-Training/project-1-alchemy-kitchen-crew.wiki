@@ -12,7 +12,6 @@ Sales Cloud - Reports and Dashboards:
 
 Sales Cloud - Price Books:
 * Standard and custom price books for marking up and discounting products.
-* Paginated, user-friendly VisualForce record page.
 
 
 Support - Cases:
@@ -26,3 +25,4 @@ Support - Cases:
 
 
 VisualForce Pages : 
+* Paginated, styled Price Book record page.

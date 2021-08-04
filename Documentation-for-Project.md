@@ -1,5 +1,11 @@
+#Opportunites
+* Added lookup to Dealership
+* Created A custom path using the different Stages (altered the stages to simplify)
+
+
 # Products
 * Record types for car, car service, and add-on features.
+* Added Lookup to Opportunities
 * Different Price books : WestCoast, EastCoastDealership, Bulk-Orders
 
 

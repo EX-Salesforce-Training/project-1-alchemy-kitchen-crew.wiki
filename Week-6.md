@@ -46,3 +46,14 @@ Looked over Visualforce Pages, Fixed up things in Campaign page, Slides, Testing
 Jawad - 
 
 Testing, Visualforce page styling, and fixing up slides, rehearsing. Overall no roadblocks.
+
+
+
+![](https://upload.wikimedia.org/wikipedia/commons/b/bd/Tesla_Motors.svg)
+
+
+# Sprint Retrospective after Project 1
+
+Looking back we delivered a Product that benefits Tesla dealerships. We made a easily navigable Visualforce Page. We did well with Styling, Reports, Dashboards.
+Story points could of been improved as well as more functionality with the Visualforce page if we had more time. We also could of focused more on the User Experience Page rather than the Employee side.
+We can commit to do more for Github practices and Merging. Fix up the kinks on manifest files/package.xml more easily with the struggles we had with it from this project.

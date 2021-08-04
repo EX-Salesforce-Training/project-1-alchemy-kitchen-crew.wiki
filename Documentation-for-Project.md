@@ -21,7 +21,23 @@
 * Case Escalation Rules: When case hasn't been addressed in 3 days (within business hours) it gets escalated to Head of Support (right now just milan, need to create users)
 
 
+# VisualForce Pages :
 # VisualForce Pages : 
-* Paginated, styled Price Book record page.
+HomePage- Jawad
+     * Navigation Buttons that are implemented on every page
+     * Displays User Info and the current date
+     * Can Create Opportunity from this page
+Dealerships Page - Milan
+     * List of all the Dealerships and the top Open Opportunities based on the product price total for products related to the opportunities
+     * Can click on a specific dealership name to populate the table below with all open opportunities for that specific dealership
+     * Clicking on the opportunity name in the table opens up that specific opportunity record page in a new tab
+Paginated, styled Price Book record page. - Evan
+     *  List of Products by pricebook
+     * Includes pagination, and can sort by pressing columns (Product, Unit Price, Type PriceBook) 
+Campaign Page
+    * Shows a list of current campaigns
+    * Form for creating a new campaign
+    * Hitting save directs the user to the newly created campaign page 
+CSS For VisualForce Pages
 * Salesforce Lightning Design System (SLDS) components for uniform styling.
 * Apex Asset components for dynamic, sortable columns.

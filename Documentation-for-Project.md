@@ -35,7 +35,7 @@
      * Can click on a specific dealership name to populate the table below with all open opportunities for that specific dealership
      * Clicking on the opportunity name in the table opens up that specific opportunity record page in a new tab
 
-## Paginated, styled Price Book record page. - Evan
+## Price Book Entries Page - Evan
      * List of Products by pricebook
      * Includes pagination, and can sort by pressing columns (Product, Unit Price, Type PriceBook) 
 

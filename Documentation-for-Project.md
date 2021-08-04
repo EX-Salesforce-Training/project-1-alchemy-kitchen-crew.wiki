@@ -36,7 +36,7 @@
      * Clicking on the opportunity name in the table opens up that specific opportunity record page in a new tab
 
 ## Paginated, styled Price Book record page. - Evan
-     *  List of Products by pricebook
+     * List of Products by pricebook
      * Includes pagination, and can sort by pressing columns (Product, Unit Price, Type PriceBook) 
 
 ## Campaign Page

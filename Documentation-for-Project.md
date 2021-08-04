@@ -23,3 +23,4 @@
 
 # VisualForce Pages : 
 * Paginated, styled Price Book record page.
+* Salesforce Lightning Design System (SLDS) components for uniform styling.

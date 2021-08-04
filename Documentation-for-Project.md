@@ -4,7 +4,7 @@
 
 
 # Sales Cloud - Reports and Dashboards:
-* Reports with charts based on region, value, and service type.
+* Reports: Product Average List Price (across price books), Products sold the most(based on closed-won Opps), Campaigns that have the most success(based on closed-won Opps)
 * Data visualization of custom report types using Lightning dashboard components.
 
 

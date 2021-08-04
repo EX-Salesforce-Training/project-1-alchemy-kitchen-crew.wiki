@@ -1,5 +1,6 @@
 # Products
 * Record types for car, car service, and add-on features.
+* Different Price books : WestCoast, EastCoastDealership, Bulk-Orders
 
 
 # Sales Cloud - Reports and Dashboards:
